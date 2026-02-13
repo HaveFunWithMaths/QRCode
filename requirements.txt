@@ -1,0 +1,7 @@
+qrcode
+pillow
+flask
+flask-sqlalchemy
+pandas
+requests
+gunicorn
