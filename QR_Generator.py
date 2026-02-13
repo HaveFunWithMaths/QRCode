@@ -6,7 +6,7 @@ import os
 # BASE_URL should be your server's address. 
 # For local testing, use http://127.0.0.1:5000
 # In production, this would be https://yourdomain.com
-BASE_URL = "http://127.0.0.1:5000"
+BASE_URL = "https://my-qr-app.onrender.com"
 
 LOGO_PATH = "Logo.png"
 OUTPUT_DIR = "generated_qrs"
